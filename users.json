@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "Shayan Ahmad",
+        "father_name": "Imran Yousaf",
+        "age": 16,
+        "email": "shayan@example.com"
+    },
+    {
+        "id": 2,
+        "name": "Shayans Ahmad",
+        "father_name": "Imran Yousaf",
+        "age": 22,
+        "email": "shayanahmad@example.com"
+    }
+]

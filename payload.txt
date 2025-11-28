@@ -1,0 +1,22 @@
+For Creating User Data:
+    curl -X POST "http://127.0.0.1:8000/users/" ^
+    -H "Content-Type: application/json" ^
+    -d "{\"id\": 1, \"name\": \"Muneeb\", \"email\": \"muneeb@example.com\", \"age\": 22}"
+
+
+For Reading User Data:
+    curl -X GET "http://127.0.0.1:8000/users/1"
+
+
+For Updating User Data:
+    curl -X PUT "http://127.0.0.1:8000/users/1" ^
+    -H "Content-Type: application/json" ^
+    -d "{\"name\": \"Muneeb Updated\", \"email\": \"muneeb_updated@example.com\", \"age\": 23}"
+
+
+For Deleting User Data:
+    curl -X DELETE "http://127.0.0.1:8000/users/1"
+
+
+Note: 
+    Ye sirf user ki id ko dekh ker usi ke ke data ko handle kerain ge.
